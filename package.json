@@ -1,0 +1,15 @@
+{
+	"name": "root",
+	"private": true,
+	"workspaces": [
+		"packages/*"
+	],
+	"scripts": {
+		"build": "npx lerna run build"
+	},
+	"devDependencies": {
+		"@types/node": "^24.10.1",
+		"lerna": "^9.0.1",
+		"typescript": "^5.9.3"
+	}
+}
